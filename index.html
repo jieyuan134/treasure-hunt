@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>异步寻宝动画</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>寻宝冒险（Async/Await 演示）</h1>
+
+  <div id="scene">
+    <div id="player" class="actor">🧭</div>
+    <div id="library" class="place">📚 图书馆</div>
+    <div id="temple" class="place">⛩️ 神庙</div>
+    <div id="side" class="place">🗺️ 支线</div>
+    <div id="chest" class="place">📦</div>
+  </div>
+
+  <div id="controls">
+    <button id="startBtn">开始寻宝</button>
+    <button id="resetBtn">重置</button>
+  </div>
+
+  <div id="log" aria-live="polite"></div>
+
+  <script src="treasure-async.js"></script>
+</body>
+</html>
